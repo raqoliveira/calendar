@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ThinkDigital//360 Tech Industry//PT
+BEGIN:VEVENT
+DTSTART:20250520T100000
+DTEND:20250520T180000
+LOCATION:Exponor, Porto
+SUMMARY:360 Tech Industry – ThinkDigital
+DESCRIPTION:Visita o stand da ThinkDigital na 360 Tech Industry. Exponor, Porto.
+URL:https://exponor.pt/360-tech-industry/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250521T100000
+DTEND:20250521T180000
+LOCATION:Exponor, Porto
+SUMMARY:360 Tech Industry – ThinkDigital
+DESCRIPTION:Visita o stand da ThinkDigital na 360 Tech Industry. Exponor, Porto.
+URL:https://exponor.pt/360-tech-industry/
+END:VEVENT
+END:VCALENDAR
